@@ -18,3 +18,6 @@ The following are some instructions on how to use it:
     - 3 = green
     - 4 = blue
 
+### Controller Example
+
+![image.png](https://images.zenhubusercontent.com/5f0e67368238228fc09554ca/bae3aa3e-223c-43b3-abb8-819a8caf2fff)
