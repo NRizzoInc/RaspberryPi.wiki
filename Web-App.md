@@ -6,7 +6,7 @@ The following are some instructions on how to use it:
 
 ## Motors
 
-- You can use the mouse to control the motors via the d-pad or o-pad on the top of the screen.
+- You can use the mouse to control the motors via the d-pad at the top-right of the screen.
 - The 'w', 'a', 's', 'd' (aka the wasd keys) or the arrow keys can be more efficiently be used to control the robots direction.
 
 ## LEDs
@@ -18,6 +18,12 @@ The following are some instructions on how to use it:
     - 3 = green
     - 4 = blue
 
+## Camera
+
+- Shows a live stream of the camera's data
+- There is a pause/play button that can be used to control whether or not the camera is recording
+- If the client or web app disconnects, the video will automatically stop itself until connection is reestablished.
+
 ### Controller Example
 
-![image.png](https://images.zenhubusercontent.com/5f0e67368238228fc09554ca/bae3aa3e-223c-43b3-abb8-819a8caf2fff)
+![image.png](https://images.zenhubusercontent.com/5f0e67368238228fc09554ca/43aee76f-732f-4dfe-b91a-dc2b0249f529)
