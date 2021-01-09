@@ -6,8 +6,8 @@ The following are some instructions on how to use it:
 
 ## Motors
 
-- You can use the mouse to control the motors via the d-pad at the top-right of the screen.
-- The 'w', 'a', 's', 'd' (aka the wasd keys) or the arrow keys can be more efficiently be used to control the robots direction.
+- The 'w', 'a', 's', 'd' (aka the wasd keys) are the easiest way to control the robots movement direction.
+- You can also use the mouse to control the motors via the d-pad at the top-right of the screen.
 
 ## LEDs
 
@@ -24,6 +24,13 @@ The following are some instructions on how to use it:
 - There is a pause/play button that can be used to control whether or not the camera is recording
 - If the client or web app disconnects, the video will automatically stop itself until connection is reestablished.
 
+## Servos (Rotates Camera)
+
+- The camera's field of view can be modified by moving the servos horizontally and vertically
+- The servos are controlled via the arrow keys
+- The degree that each servo moves from each arrow key can be changed by the slider labeled `Servo Sensitivity`
+    - Be careful setting it to high values as you may damage the hardware by going to fast
+
 ### Controller Example
 
-![image.png](https://images.zenhubusercontent.com/5f0e67368238228fc09554ca/43aee76f-732f-4dfe-b91a-dc2b0249f529)
+![image.png](https://images.zenhubusercontent.com/5f0e67368238228fc09554ca/7bcdc777-0726-475e-8bb8-21bf5f659465)
