@@ -33,4 +33,4 @@ The following are some instructions on how to use it:
 
 ### Controller Example
 
-![image.png](https://images.zenhubusercontent.com/5f0e67368238228fc09554ca/7bcdc777-0726-475e-8bb8-21bf5f659465)
+![image.png](https://images.zenhubusercontent.com/5f0e67368238228fc09554ca/8d22ff60-a1b8-428a-8866-742c27ef3bf8)
